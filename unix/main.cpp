@@ -9,7 +9,7 @@
 
 using namespace std;
 
-/* Вариант: 8 (BFJK)
+/* Вариант: 8 (AFIM)
 * A – независимые процессы (fork(), execv(), wait());
 * F – сигналы (kill(), sigaction(), sigemptyset());
 * I – именованные каналы FIFO (mkfifo(), open(), read(), write(), unlink());
