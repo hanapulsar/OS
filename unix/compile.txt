@@ -1,0 +1,6 @@
+g++ main.cpp -o main -Wall
+g++ mult.cpp -o mult -Wall
+g++ add.cpp -o add -Wall
+g++ sqrt_proc.cpp -o sqrt_proc -Wall -lm
+
+./main
