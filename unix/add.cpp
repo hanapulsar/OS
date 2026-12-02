@@ -47,6 +47,8 @@ int main() {
     cout << "[Add PID=" << getpid() << "] Запущен." << endl;
 
     while (!need_exit) {
+        pause();
+        if (need_exit) break;
         if (got_task) {
             got_task = 0;
             TaskMsg msg{};
@@ -57,8 +59,6 @@ int main() {
                 write(fd_res, &res, sizeof(res));
                 kill(getppid(), SIGUSR1);
             }
-        } else {
-            usleep(1000);
         }
     }
 

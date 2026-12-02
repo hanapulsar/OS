@@ -57,7 +57,7 @@ double run_task(pid_t worker_pid, int fd_req, int fd_res, double x, double y) {
     kill(worker_pid, SIGUSR1);
 
     while (!got_reply) {
-        usleep(1000);
+        pause();
     }
 
     double result = 0.0;
